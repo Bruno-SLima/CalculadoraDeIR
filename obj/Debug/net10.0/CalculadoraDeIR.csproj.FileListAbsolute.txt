@@ -12,3 +12,4 @@ C:\Balta\CalculadoraDeIR\obj\Debug\net10.0\refint\CalculadoraDeIR.dll
 C:\Balta\CalculadoraDeIR\obj\Debug\net10.0\CalculadoraDeIR.pdb
 C:\Balta\CalculadoraDeIR\obj\Debug\net10.0\CalculadoraDeIR.genruntimeconfig.cache
 C:\Balta\CalculadoraDeIR\obj\Debug\net10.0\ref\CalculadoraDeIR.dll
+C:\Balta\CalculadoraDeIR\obj\Debug\net10.0\CalculadoraDeIR.sourcelink.json
